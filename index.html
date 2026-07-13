@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Learning tools · Sam Rupprechter</title>
+    <meta
+      name="description"
+      content="Small interactive tools I built to learn things, hosted at learn.rupprechter.ch."
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #fbfbf9;
+        --fg: #23272b;
+        --muted: #6b7280;
+        --card: #ffffff;
+        --border: #e5e7eb;
+        --accent: #2f6f8f;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #16191d;
+          --fg: #d7dbe0;
+          --muted: #8b939c;
+          --card: #1e2227;
+          --border: #2b3036;
+          --accent: #6fb3d2;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        display: flex;
+        justify-content: center;
+        padding: 3rem 1.25rem;
+      }
+      main {
+        width: 100%;
+        max-width: 44rem;
+      }
+      header {
+        margin-bottom: 2.5rem;
+      }
+      h1 {
+        font-size: 1.6rem;
+        margin: 0 0 0.5rem;
+      }
+      header p {
+        margin: 0;
+        color: var(--muted);
+      }
+      header a {
+        color: var(--accent);
+      }
+      ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        gap: 1rem;
+      }
+      .tool {
+        display: block;
+        padding: 1.25rem 1.4rem;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        text-decoration: none;
+        color: inherit;
+        transition: border-color 0.15s ease, transform 0.15s ease;
+      }
+      .tool:hover {
+        border-color: var(--accent);
+        transform: translateY(-2px);
+      }
+      .tool h2 {
+        margin: 0 0 0.3rem;
+        font-size: 1.1rem;
+        color: var(--accent);
+      }
+      .tool p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+      footer {
+        margin-top: 3rem;
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+      footer a {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Learning tools</h1>
+        <p>
+          Small interactive things I built to understand a topic by teaching it.
+          More context on
+          <a href="https://rupprechter.ch/learnings/">rupprechter.ch</a>.
+        </p>
+      </header>
+
+      <ul>
+        <li>
+          <a class="tool" href="./learn-cors/">
+            <h2>CORS, explained &rarr;</h2>
+            <p>
+              An interactive guide to Cross-Origin Resource Sharing: what it is,
+              why it exists, and how to fix the errors it produces.
+            </p>
+          </a>
+        </li>
+        <li>
+          <a class="tool" href="./learn-delta-lake/">
+            <h2>Delta Lake Explorer &rarr;</h2>
+            <p>
+              Simulate appends, deletes, OPTIMIZE and VACUUM to watch the Delta
+              transaction log grow and time-travel through versions.
+            </p>
+          </a>
+        </li>
+        <li>
+          <a class="tool" href="./learn-apache-iceberg/">
+            <h2>Apache Iceberg &rarr;</h2>
+            <p>
+              Visualizing how Iceberg turns a bucket of Parquet files into a real
+              table through its metadata tree.
+            </p>
+          </a>
+        </li>
+      </ul>
+
+      <footer>
+        Source for these lives under
+        <a href="https://github.com/just-barcodes">github.com/just-barcodes</a>.
+      </footer>
+    </main>
+  </body>
+</html>
