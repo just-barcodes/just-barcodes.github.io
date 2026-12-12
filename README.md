@@ -1,3 +1,5 @@
+> **Moved.** The landing page for the learning pages is now generated from [just-barcodes/learn-pages](https://github.com/just-barcodes/learn-pages) and served at https://learn.rupprechter.ch/. This repository is archived.
+
 # just-barcodes.github.io
 
 The GitHub user site. Its only job is to be the landing page at
