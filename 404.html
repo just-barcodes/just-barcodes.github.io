@@ -3,11 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Moved to learn.rupprechter.ch</title>
-    <script>location.replace("https://learn.rupprechter.ch" + location.pathname + location.search + location.hash);</script>
-    <noscript><meta http-equiv="refresh" content="0; url=https://learn.rupprechter.ch/" /></noscript>
+    <title>Moved to rupprechter.ch/learnings</title>
+    <script>
+      var m = location.pathname.match(/^\/learn-(cors|delta-lake|apache-iceberg|llm-agents)(\/|$)/);
+      location.replace("https://rupprechter.ch/learnings/" + (m ? m[1] + "/" : "") + location.hash);
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=https://rupprechter.ch/learnings/" /></noscript>
   </head>
   <body>
-    <p>This site has moved to <a href="https://learn.rupprechter.ch/">learn.rupprechter.ch</a>.</p>
+    <p>This site has moved to <a href="https://rupprechter.ch/learnings/">rupprechter.ch/learnings</a>.</p>
   </body>
 </html>
